@@ -1,0 +1,11 @@
+collection_name: Chroma
+persist_directory: chroma
+
+chunk_size: 200
+overlap: 20
+separators: ["\n\n","\n",".",",","?","!","。","，"," ", "","？","！"]
+
+k: 3
+md5_path: md5.txt
+allow_file_list: ["txt","pdf"]
+data_path: data

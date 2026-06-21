@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.log
+logs/
+streamlit_stdout.log
+streamlit_stderr.log
+agent/tools/chroma/

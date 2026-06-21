@@ -1,0 +1,3 @@
+main_prompts: "prompts/main_prompts.txt"
+rag_prompts: "prompts/rag_prompts.txt"
+report_prompts: "prompts/report_prompts.txt"
